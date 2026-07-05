@@ -1,0 +1,3 @@
+certs/
+san.cnf
+.env
